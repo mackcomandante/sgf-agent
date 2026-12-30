@@ -81,3 +81,7 @@ python3 -m unittest discover tests
 ```
 
 This is not a DICT product, and finishing every step does not guarantee a grant.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Copyright 2026 Exoasia Innovation Hub.
