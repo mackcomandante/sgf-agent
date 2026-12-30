@@ -1,0 +1,523 @@
+{
+ "track": "A",
+ "phases": {
+  "2": "Customer discovery",
+  "3": "Market and business model",
+  "4": "Product",
+  "5": "Work plan and budget"
+ },
+ "steps": [
+  {
+   "id": "2.1",
+   "name": "Problem statement and target segment",
+   "file": "2.1-problem-statement.md",
+   "needs": [
+    "setup"
+   ],
+   "role": "Lead",
+   "hours": 0.5,
+   "done": "One paragraph, one segment",
+   "skill": "sgf-discovery",
+   "headings": [
+    "Problem",
+    "Target segment",
+    "Why now",
+    "What we do not know yet"
+   ],
+   "max_words": 350
+  },
+  {
+   "id": "2.2",
+   "name": "Value proposition canvas, first draft",
+   "file": "2.2-value-proposition-draft.md",
+   "needs": [
+    "2.1"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Every line tagged as an assumption",
+   "skill": "sgf-discovery",
+   "headings": [
+    "Customer jobs",
+    "Pains",
+    "Gains",
+    "Products and services",
+    "Pain relievers",
+    "Gain creators"
+   ],
+   "max_words": 600
+  },
+  {
+   "id": "2.3",
+   "name": "Jobs to be done",
+   "file": "2.3-jobs.md",
+   "needs": [
+    "2.2"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Top three jobs, J1 to J3",
+   "skill": "sgf-discovery",
+   "headings": [
+    "J1",
+    "J2",
+    "J3"
+   ],
+   "max_words": 500
+  },
+  {
+   "id": "2.4",
+   "name": "Riskiest assumptions, each with a falsifier",
+   "file": "2.4-assumptions.csv",
+   "needs": [
+    "2.3"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Three assumptions; stop result written first",
+   "skill": "sgf-discovery"
+  },
+  {
+   "id": "2.5",
+   "name": "Experiment design",
+   "file": "2.5-experiment-design.md",
+   "needs": [
+    "2.4"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Method, sample, threshold and falsifier on one page",
+   "skill": "sgf-discovery",
+   "gate": {
+    "locks": [
+     "2.4-assumptions.csv",
+     "2.5-experiment-design.md"
+    ],
+    "statement": "The stop results were set before the interviews, and we will accept them."
+   },
+   "headings": [
+    "Question",
+    "Method",
+    "Sample",
+    "Success threshold",
+    "Stop result",
+    "Schedule",
+    "Bias controls"
+   ],
+   "max_words": 600
+  },
+  {
+   "id": "2.6",
+   "name": "Interview guide, screener and consent form",
+   "file": "2.6-interview-guide.md",
+   "needs": [
+    "2.5"
+   ],
+   "role": "Lead",
+   "hours": 1.5,
+   "done": "Up to ten questions, a screener and a consent line",
+   "skill": "sgf-discovery",
+   "headings": [
+    "Screener",
+    "Consent",
+    "Questions",
+    "After the interview"
+   ],
+   "max_words": 800
+  },
+  {
+   "id": "2.7",
+   "name": "List and message likely participants",
+   "file": "2.7-outreach.csv",
+   "needs": [
+    "2.1"
+   ],
+   "role": "Product",
+   "hours": 1.5,
+   "done": "At least 15 people contacted",
+   "skill": "sgf-discovery"
+  },
+  {
+   "id": "2.8",
+   "name": "Screen and book five interviews",
+   "file": "2.8-bookings.csv",
+   "needs": [
+    "2.6",
+    "2.7"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Five confirmed times",
+   "skill": "sgf-discovery"
+  },
+  {
+   "id": "2.9",
+   "name": "Interviews 1 to 3, logged in the register",
+   "file": "interview-register.csv",
+   "needs": [
+    "2.8"
+   ],
+   "role": "Lead",
+   "hours": 4,
+   "done": "Three entries logged the same day",
+   "skill": "sgf-discovery"
+  },
+  {
+   "id": "2.10",
+   "name": "Interviews 4 and 5, logged in the register",
+   "file": "interview-register.csv",
+   "needs": [
+    "2.9"
+   ],
+   "role": "Lead",
+   "hours": 2.5,
+   "done": "Five real entries; none invented",
+   "skill": "sgf-discovery",
+   "gate": {
+    "locks": [
+     "interview-register.csv",
+     "notes/"
+    ],
+    "statement": "Every interview in the register took place, with the person's consent, on the date shown."
+   }
+  },
+  {
+   "id": "2.11",
+   "name": "Problem validation report with persona and needs",
+   "file": "2.11-validation-report.md",
+   "needs": [
+    "2.10"
+   ],
+   "role": "Lead",
+   "hours": 3,
+   "done": "Two pages with counts and quotes",
+   "skill": "sgf-discovery",
+   "headings": [
+    "Question and method",
+    "Who we spoke to",
+    "Results against the stop results",
+    "Persona",
+    "Needs assessment",
+    "What people said",
+    "Limits",
+    "Decision"
+   ],
+   "max_words": 1300
+  },
+  {
+   "id": "2.12",
+   "name": "Value proposition canvas, revised from evidence",
+   "file": "2.12-value-proposition.md",
+   "needs": [
+    "2.11"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "Changes marked against the draft",
+   "skill": "sgf-discovery",
+   "gate": {
+    "locks": [
+     "2.11-validation-report.md",
+     "2.12-value-proposition.md"
+    ],
+    "statement": "This canvas says what the evidence says, including what went against us."
+   },
+   "headings": [
+    "Customer jobs",
+    "Pains",
+    "Gains",
+    "Products and services",
+    "Pain relievers",
+    "Gain creators",
+    "Changes from the draft"
+   ],
+   "max_words": 800
+  },
+  {
+   "id": "2.13",
+   "name": "Concept note",
+   "file": "2.13-concept-note.md",
+   "needs": [
+    "2.12"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "One page",
+   "skill": "sgf-discovery",
+   "headings": [
+    "The problem",
+    "The solution",
+    "What is new",
+    "Evidence so far",
+    "What Track A will fund",
+    "Team"
+   ],
+   "max_words": 550
+  },
+  {
+   "id": "3.1",
+   "name": "Competitor and alternatives analysis",
+   "file": "3.1-competitors.csv",
+   "needs": [
+    "2.1"
+   ],
+   "role": "Operations",
+   "hours": 2,
+   "done": "Five rows, including doing nothing",
+   "skill": "sgf-market"
+  },
+  {
+   "id": "3.2",
+   "name": "Market size: TAM, SAM and SOM",
+   "file": "3.2-market-size.csv",
+   "needs": [
+    "2.1"
+   ],
+   "role": "Operations",
+   "hours": 2.5,
+   "done": "Bottom-up, with cited sources",
+   "skill": "sgf-market"
+  },
+  {
+   "id": "3.3",
+   "name": "Business model canvas",
+   "file": "3.3-business-model-canvas.md",
+   "needs": [
+    "2.12",
+    "3.1",
+    "3.2"
+   ],
+   "role": "Operations",
+   "hours": 1.5,
+   "done": "One page",
+   "skill": "sgf-market",
+   "headings": [
+    "Customer segments",
+    "Value propositions",
+    "Channels",
+    "Customer relationships",
+    "Revenue streams",
+    "Key resources",
+    "Key activities",
+    "Key partnerships",
+    "Cost structure"
+   ],
+   "max_words": 600
+  },
+  {
+   "id": "4.1",
+   "name": "User flow, first draft",
+   "file": "4.1-user-flow.csv",
+   "needs": [
+    "2.3"
+   ],
+   "role": "Product",
+   "hours": 2,
+   "done": "Main flow only",
+   "skill": "sgf-product"
+  },
+  {
+   "id": "4.2",
+   "name": "Must-have feature list",
+   "file": "4.2-features.csv",
+   "needs": [
+    "2.3"
+   ],
+   "role": "Product",
+   "hours": 1,
+   "done": "Each feature serves a top job",
+   "skill": "sgf-product"
+  },
+  {
+   "id": "4.3",
+   "name": "Wireframes",
+   "file": "4.3-wireframes.html",
+   "needs": [
+    "4.1",
+    "4.2"
+   ],
+   "role": "Product",
+   "hours": 3,
+   "done": "Three to five key screens",
+   "skill": "sgf-product"
+  },
+  {
+   "id": "4.4",
+   "name": "Clickable mock-up",
+   "file": "4.4-mockup.html",
+   "needs": [
+    "4.3"
+   ],
+   "role": "Product",
+   "hours": 4,
+   "done": "Wireframes linked end to end",
+   "skill": "sgf-product"
+  },
+  {
+   "id": "4.5",
+   "name": "Correct the flow and screens from the evidence",
+   "file": "4.5-evidence-changes.csv",
+   "needs": [
+    "2.12",
+    "4.4"
+   ],
+   "role": "Product",
+   "hours": 1.5,
+   "done": "Matches the revised canvas",
+   "skill": "sgf-product",
+   "gate": {
+    "locks": [
+     "4.1-user-flow.csv",
+     "4.2-features.csv",
+     "4.4-mockup.html",
+     "4.5-evidence-changes.csv"
+    ],
+    "statement": "The mock-up matches the revised canvas, and this is the prototype we will build."
+   }
+  },
+  {
+   "id": "4.6",
+   "name": "Prototype build plan and roadmap",
+   "file": "4.6-build-plan.csv",
+   "needs": [
+    "4.4"
+   ],
+   "role": "Product",
+   "hours": 2,
+   "done": "Steps, people, tools and months",
+   "skill": "sgf-product"
+  },
+  {
+   "id": "5.1",
+   "name": "Six-month validation plan with feedback process",
+   "file": "5.1-validation-plan.md",
+   "needs": [
+    "2.5",
+    "2.11"
+   ],
+   "role": "Product",
+   "hours": 2,
+   "done": "Funds new work, not finished interviews",
+   "skill": "sgf-budget",
+   "headings": [
+    "Already done",
+    "What the grant will test",
+    "Method and sample",
+    "Schedule by month",
+    "Success measures",
+    "Feedback process",
+    "Risks"
+   ],
+   "max_words": 1100
+  },
+  {
+   "id": "5.2",
+   "name": "Four milestones, deliverables and proof",
+   "file": "5.2-milestones.csv",
+   "needs": [
+    "4.6",
+    "5.1"
+   ],
+   "role": "Product",
+   "hours": 1.5,
+   "done": "Two activities per milestone",
+   "skill": "sgf-budget"
+  },
+  {
+   "id": "5.3",
+   "name": "Resource plan",
+   "file": "5.3-resources.csv",
+   "needs": [
+    "5.2"
+   ],
+   "role": "Operations",
+   "hours": 1,
+   "done": "People, tools and materials per activity",
+   "skill": "sgf-budget"
+  },
+  {
+   "id": "5.4",
+   "name": "Quotes and rate basis",
+   "file": "5.4-rates.csv",
+   "needs": [
+    "5.3"
+   ],
+   "role": "Operations",
+   "hours": 1.5,
+   "done": "A saved quote or published price for every rate",
+   "skill": "sgf-budget"
+  },
+  {
+   "id": "5.5",
+   "name": "Line-item budget",
+   "file": "5.5-budget.csv",
+   "needs": [
+    "5.4"
+   ],
+   "role": "Operations",
+   "hours": 1.5,
+   "done": "At most ₱500,000",
+   "skill": "sgf-budget"
+  },
+  {
+   "id": "5.6",
+   "name": "Tranche table",
+   "file": "5.6-tranches.csv",
+   "needs": [
+    "5.5",
+    "5.2"
+   ],
+   "role": "Operations",
+   "hours": 0.5,
+   "done": "Four tranches of 25%; totals match the budget",
+   "skill": "sgf-budget",
+   "gate": {
+    "locks": [
+     "5.2-milestones.csv",
+     "5.5-budget.csv",
+     "5.6-tranches.csv"
+    ],
+    "statement": "We can deliver these milestones for this money, and every rate has a real basis."
+   }
+  },
+  {
+   "id": "5.7",
+   "name": "Written cost justification",
+   "file": "5.7-cost-justification.md",
+   "needs": [
+    "5.5"
+   ],
+   "role": "Operations",
+   "hours": 1,
+   "done": "Three to five sentences per category; every budget line cited",
+   "skill": "sgf-budget",
+   "headings": [
+    "Personnel & Technical Services",
+    "Prototype Materials & Software Tools",
+    "Validation & Customer Discovery Activities",
+    "Intellectual Property (IP) & Regulatory Compliance",
+    "Cloud Infrastructure & Operational Logistics"
+   ],
+   "max_words": 1300
+  },
+  {
+   "id": "5.8",
+   "name": "Track A justification",
+   "file": "5.8-track-a-justification.md",
+   "needs": [
+    "2.11",
+    "5.2"
+   ],
+   "role": "Lead",
+   "hours": 1,
+   "done": "One page",
+   "skill": "sgf-budget",
+   "headings": [
+    "Proposed Activities",
+    "Target Outputs",
+    "Aligned Track A Objectives"
+   ],
+   "max_words": 700
+  }
+ ]
+}

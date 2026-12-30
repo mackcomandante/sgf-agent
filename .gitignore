@@ -1,0 +1,6 @@
+# Venture work holds interview notes, contacts and prices. It must never reach a shared repository.
+ventures/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

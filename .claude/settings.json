@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python sgf.py new:*)",
+      "Bash(python3 sgf.py new:*)",
+      "Bash(python3 sgf.py status:*)",
+      "Bash(python3 sgf.py next:*)",
+      "Bash(python3 sgf.py start:*)",
+      "Bash(python3 sgf.py note:*)",
+      "Bash(python3 sgf.py check:*)",
+      "Bash(python3 sgf.py evidence:*)",
+      "Bash(python3 sgf.py tranches:*)",
+      "Bash(python3 sgf.py pack:*)",
+      "Bash(python sgf.py status:*)",
+      "Bash(python sgf.py next:*)",
+      "Bash(python sgf.py start:*)",
+      "Bash(python sgf.py note:*)",
+      "Bash(python sgf.py check:*)",
+      "Bash(python sgf.py evidence:*)",
+      "Bash(python sgf.py tranches:*)",
+      "Bash(python sgf.py pack:*)"
+    ],
+    "ask": [
+      "Bash(python3 sgf.py approve:*)",
+      "Bash(python sgf.py approve:*)"
+    ],
+    "deny": [
+      "Read(./ventures/*/private/**)",
+      "Edit(./ventures/*/approvals.json)"
+    ]
+  }
+}
